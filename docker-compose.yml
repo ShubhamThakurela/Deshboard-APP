@@ -59,9 +59,9 @@ services:
       - EMAILS_FROM_EMAIL=youremail@example.com
       - POSTGRES_SERVER=db
       - POSTGRES_PORT=5432  # Default PostgreSQL port
-      - POSTGRES_DB=spiderweb  # Set your local PostgreSQL database
-      - POSTGRES_USER=spiderweb  # Set your local PostgreSQL user
-      - POSTGRES_PASSWORD=root  # Set your local PostgreSQL password
+      - POSTGRES_DB=  # Set your local PostgreSQL database
+      - POSTGRES_USER=  # Set your local PostgreSQL user
+      - POSTGRES_PASSWORD=  # Set your local PostgreSQL password
       - SENTRY_DSN=  # Leave empty if not using Sentry
 
     build:
